@@ -530,7 +530,7 @@
     "name": "Royal Diplomat",
     "team": "traveller",
     "ability": "Twice per game, you may give a short speech before voting commences to execute a player.",
-    "reminders": ["first_use", "second_use"],
+    "reminders": ["first_use", "second_use"]
   },
   {
     "id": "travelling_merchant",
