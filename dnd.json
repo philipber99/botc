@@ -523,6 +523,46 @@
     "reminders": [],
     "remindersGlobal": [
         "Poisoned"      
-    ]
-  }
+    ]    
+  },
+  {
+    "id": "royal_diplotmat",
+    "name": "Royal Diplomat",
+    "team": "traveller",
+    "ability": "Twice per game if you are not the defendant or prosecution at a trial, you may give a short speech before voting commences to execute a player.",
+    "reminders": ["first_use", "second_use"],
+  },
+  {
+    "id": "travelling_merchant",
+    "name": "Travelling Merchant",
+    "team": "traveller",
+    "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a trinket they can consume once. If the alignment of the player and merchant match, the trinket adds 3 votes at a trial. If their alignments differ, the trinket subtracts 3 votes.",
+    "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
+    "otherNight" : 30,
+    "otherNightReminder" : "If the merchant does not have the trinket_sold tab, check if a player has the nominated_today flag (they nominated and the player was executed). If so, wake that player and ask if they want to buy a trinket. If they do, mark Merchant as trinket_sold. Mark player with good_trinket or evil_trinket dependong if player and merchant alignments match."
+  }, 
+  {
+    "id": "hired_mercenary",
+    "name": "Hired Mercenary",
+    "team": "traveller",
+    "ability": "A random player from the same team has hired a mercenary. Once per game, they can kidnap a player for 1 day. The player registers as dead until the following night.",
+    "reminders": ["hired_mercenary", "mercenary_used", "kidnapped"],
+    "firstNight" : 30,
+    "otherNight" : 30,
+    "firstNightReminder" : "Mark a random player from the same team with hired_mercenary. Wake that player and tell them they have a hired mercenary. They can use them the first night.".
+    "otherNightReminder" : "Check if a player is marked as kidnapped. If so, remove the tag. At dawn, tell players the player is now alive. Otherwise, if a player is marked as hired_mercenary and has not been marked with mercenary used, wake them up. Ask if they want to kidnap anyone. If they do, mark the player with mercenary_used and mark the target player with kidnapped."
+  }, 
+  {
+    "id": "pilgrim",
+    "name": "The Pilgrim",
+    "team": "traveller",
+    "ability": "You start with 1 cleric spell.",
+    "reminders": ["spell_consumed"],
+    "firstNight" : 30,
+    "otherNight" : 30,
+    "firstNightReminder" : "Wake the player and tell them what spell they have. Mark the spell tag from the cleric list on the player.".
+    "otherNightReminder" : "Check if the player has not used their spell. If not, wake them and ask if they want to use it. If so, mark the player with spell_consumed and execute the spell as per that spell's rules."
+  },   
 ]
+
+
