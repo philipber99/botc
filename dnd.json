@@ -549,7 +549,7 @@
     "reminders": ["hired_mercenary", "mercenary_used", "kidnapped"],
     "firstNight" : 30,
     "otherNight" : 30,
-    "firstNightReminder" : "Mark a random player from the same team with hired_mercenary. Wake that player and tell them they have a hired mercenary. They can use them the first night.".
+    "firstNightReminder" : "Mark a random player from the same team with hired_mercenary. Wake that player and tell them they have a hired mercenary. They can use them the first night.",
     "otherNightReminder" : "Check if a player is marked as kidnapped. If so, remove the tag. At dawn, tell players the player is now alive. Otherwise, if a player is marked as hired_mercenary and has not been marked with mercenary used, wake them up. Ask if they want to kidnap anyone. If they do, mark the player with mercenary_used and mark the target player with kidnapped."
   }, 
   {
@@ -560,7 +560,7 @@
     "reminders": ["spell_consumed"],
     "firstNight" : 30,
     "otherNight" : 30,
-    "firstNightReminder" : "Wake the player and tell them what spell they have. Mark the spell tag from the cleric list on the player.".
+    "firstNightReminder" : "Wake the player and tell them what spell they have. Mark the spell tag from the cleric list on the player.",
     "otherNightReminder" : "Check if the player has not used their spell. If they have not, wake them and ask if they want to use it. If so, mark the player with spell_consumed and execute the spell as per that spell's rules."
   }
 ]
