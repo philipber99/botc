@@ -564,9 +564,10 @@
     ]    
   },
   {
-    "id": "royal_diplotmat",
+    "id": "royal_diplomat",
     "name": "Royal Diplomat",
     "team": "traveller",
+    "image": "https://philipber99.github.io/botc/icons/royal_diplomat.png",    
     "ability": "Twice per game, you may give a short speech before voting commences to execute a player.",
     "reminders": ["first_use", "second_use"]
   },
@@ -574,6 +575,7 @@
     "id": "traveling_merchant",
     "name": "Traveling Merchant",
     "team": "traveller",
+    "image": "https://philipber99.github.io/botc/icons/traveling_merchant.png",    
     "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a one-time use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
     "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
     "otherNight" : 30,
@@ -583,6 +585,7 @@
     "id": "hired_mercenary",
     "name": "Hired Mercenary",
     "team": "traveller",
+    "image": "https://philipber99.github.io/botc/icons/hired_mercenary.png",    
     "ability": "A random player has hired a mercenary. Once per game, the hiring player may kidnap another player for 1 day. That player registers as dead until the following night.",
     "reminders": ["hired_mercenary", "mercenary_used", "kidnapped"],
     "firstNight" : 30,
@@ -594,6 +597,7 @@
     "id": "the_pilgrim",
     "name": "The Pilgrim",
     "team": "traveller",
+    "image": "https://philipber99.github.io/botc/icons/the_pilgrim.png",    
     "ability": "You start with 1 cleric spell.",
     "reminders": ["spell_consumed"],
     "firstNight" : 30,
