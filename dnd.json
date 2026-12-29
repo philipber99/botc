@@ -431,7 +431,7 @@
     ],
     "firstNight": 0,
     "otherNight": 20,
-    "otherNightReminder": "Wake Dragon. If the last ACTUAL choice was nobody, choose three victims; otherwise choose one or nobody. Resolve each Demon-caused kill individually: an unused Warlock block prevents the next one, even in a multi-kill sequence. Apply defenses. Mark Skipped last night only if Dragon selected nobody, not if a chosen victim survived."
+    "otherNightReminder": "Wake Dragon. If marked Skipped Last Night, clear that marker and choose three victims; otherwise choose one or nobody. If nobody, mark as Skipped Last Night."
   },
   {
     "id": "lich",
@@ -462,7 +462,7 @@
     "firstNight": 20,
     "otherNight": 20,
     "firstNightReminder": "Wake Vampire to bite a player; Bite resolves next night separately.",
-    "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. First bite of the game always converts to evil. If the latter, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
+    "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. First bite of the game always converts to evil. If evil-converted, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
   },
   {
     "id": "dndspellsilence",
