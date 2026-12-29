@@ -21,6 +21,13 @@
       "hunter",
       "elemental",
       "sprite",
+      "eyestalk_poison",
+      "eyestalk_silence",
+      "eyestalk_feral",
+      "hired_mercenary",
+      "royal_diplomat",
+      "traveling_merchant",
+      "the_pilgrim",
       "dawn"
     ],
     "otherNight": [
@@ -44,6 +51,13 @@
       "bard",
       "elemental",
       "sprite",
+      "eyestalk_poison",
+      "eyestalk_silence",
+      "eyestalk_feral",
+      "hired_mercenary",
+      "royal_diplomat",
+      "traveling_merchant",
+      "the_pilgrim",      
       "dawn"
     ],
     "almanac": "https://1drv.ms/x/c/9338706e82e77998/IQC2UnQn9cQfSKVr8ewL5p2BAbFyUUazimbWCmZHOiE47OE?e=zIL1aO"
@@ -359,7 +373,7 @@
     "otherNightReminder": "On NIGHT 2 only, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a FRESH copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
   },
   {
-    "id": "eye_stalk",
+    "id": "eye_stalk_poison",
     "name": "Eye Stalk (Poison)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night select a player, they are poisoned until the end of the next day.",
@@ -372,7 +386,7 @@
     "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
   },
   {
-    "id": "eye_stalk",
+    "id": "eye_stalk_silence",
     "name": "Eye Stalk (Silence)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night select a player, they are silenced until the end of the next day.",
@@ -385,7 +399,7 @@
     "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
   {
-    "id": "eye_stalk",
+    "id": "eye_stalk_feral",
     "name": "Eye Stalk (Feral)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night select a player, they are feral until the end of the next day.",
@@ -401,7 +415,7 @@
     "id": "beholder",
     "name": "Beholder",
     "team": "demon",
-    "ability": "Your minions are eye stalks. Each night, select a player. They can not wake this evening to use a power and will die on the following night. +1 outsider.",
+    "ability": "Your minions are eye stalks. Each night select a player. They can not wake this evening to use a power and will die on the following night. +1 outsider.",
     "image": "https://philipber99.github.io/botc/icons/beholder.png",
     "reminders": [
       "Dies next night",
@@ -456,7 +470,7 @@
     "firstNight": 110,
     "otherNight": 110,
     "firstNightReminder": "Wake Vampire to bite a player; Bite resolves next night separately.",
-    "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. If the latter, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
+    "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. First bite of the game always converts to evil. If the latter, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
   },
   {
     "id": "dndspellsilence",
@@ -565,8 +579,8 @@
     "reminders": ["first_use", "second_use"]
   },
   {
-    "id": "travelling_merchant",
-    "name": "Travelling Merchant",
+    "id": "traveling_merchant",
+    "name": "Traveling Merchant",
     "team": "traveller",
     "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a one-time use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
     "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
@@ -585,7 +599,7 @@
     "otherNightReminder" : "Check if a player is marked as kidnapped. If so, remove the tag. At dawn, tell players the player is now alive. Otherwise, if a player is marked as hired_mercenary and has not been marked with mercenary used, wake them up. Ask if they want to kidnap anyone. If they do, mark the player with mercenary_used and mark the target player with kidnapped."
   }, 
   {
-    "id": "pilgrim",
+    "id": "the_pilgrim",
     "name": "The Pilgrim",
     "team": "traveller",
     "ability": "You start with 1 cleric spell.",
