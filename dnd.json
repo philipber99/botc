@@ -171,16 +171,16 @@
     "id": "warlock",
     "name": "Warlock",
     "team": "townsfolk",
-    "ability": "The demon knows who you are. If you nominate and execute an evil player, you become evil. If that player is the demon, you become the demon.",
+    "ability": "The demon knows who you are. If you nominate and execute an outsider, the demon does not get to choose a player to kill that night.",
     "image": "https://philipber99.github.io/botc/icons/warlock.png",
     "reminders": [
       "Known to Demon",
-      "Executed Evil Player"
+      "Executed an outsider"
     ],
     "firstNight": 15,
     "otherNight": 0,
     "firstNightReminder": "Wake the Demon and identify the Warlock.",
-    "otherNightReminder": "If the Warlock nominated and executed an evil player during the day, wake up the Warlock; tell them that they are evil. If the executed player was the demon, tell the Warlock they are Demon."
+    "otherNightReminder": "If the Warlock has the Executed an outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an outsider."
   },
   {
     "id": "dndwizard",
@@ -415,7 +415,8 @@
     ],
     "firstNight": 0,
     "otherNight": 20,
-    "otherNightReminder": "Clear the Dies Next Night marker on any players and mark them as killed. Wake Beholder to delayed kill. Mark that target with Dies Next Night; do not wake target for their power."
+    "firstNightReminder": "Wake Beholder for delayed kill. Mark that target with Dies Next Night; do not wake target for their power.",
+    "otherNightReminder": "Clear the Dies Next Night marker on any players and mark them as killed. Wake Beholder for delayed kill. Mark that target with Dies Next Night; do not wake target for their power."
   },
   {
     "id": "dragon",
