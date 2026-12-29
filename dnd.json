@@ -369,7 +369,7 @@
     "id": "eye_stalk_poison",
     "name": "Eye Stalk (Poison)",
     "team": "minion",
-    "ability": "Beholder must be in play. Each night select a player, they are poisoned until the end of the next day.",
+    "ability": "Beholder must be in play. Each night you may select a different player, they are poisoned until the end of the next day.",
     "image": "https://philipber99.github.io/botc/icons/beholder_eyestalk.png",
     "reminders": [
       "Poisoned (eye stalk)"
@@ -382,7 +382,7 @@
     "id": "eye_stalk_silence",
     "name": "Eye Stalk (Silence)",
     "team": "minion",
-    "ability": "Beholder must be in play. Each night select a player, they are silenced until the end of the next day.",
+    "ability": "Beholder must be in play. Each night you may select a different player, they are silenced until the end of the next day.",
     "image": "https://philipber99.github.io/botc/icons/beholder_eyestalk.png",
     "reminders": [
       "Silenced (eye stalk)"
@@ -395,7 +395,7 @@
     "id": "eye_stalk_feral",
     "name": "Eye Stalk (Feral)",
     "team": "minion",
-    "ability": "Beholder must be in play. Each night select a player, they are feral until the end of the next day.",
+    "ability": "Beholder must be in play. Each night you may select a different player, they are feral until the end of the next day.",
     "image": "https://philipber99.github.io/botc/icons/beholder_eyestalk.png",
     "reminders": [
       "Feral (eye stalk)"
