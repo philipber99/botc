@@ -382,7 +382,7 @@
       "Poisoned (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 0,
+    "otherNight": 30,
     "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
   },
   {
@@ -395,7 +395,7 @@
       "Silenced (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 0,
+    "otherNight": 30,
     "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
   {
@@ -408,7 +408,7 @@
       "Feral (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 0,
+    "otherNight": 30,
     "otherNightReminder": "Clear all players with feral (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as feral (eye stalk). Wake feral player and inform them."
   },
   {
@@ -418,7 +418,7 @@
     "ability": "Your minions are eye stalks. Each night select a player. They can not wake this evening to use a power and will die on the following night. +1 outsider.",
     "image": "https://philipber99.github.io/botc/icons/beholder.png",
     "reminders": [
-      "Dies next night",
+      "Dies next night"
     ],
     "firstNight": 0,
     "otherNight": 100,
@@ -447,13 +447,12 @@
     "ability": "On the first night, choose an evil player to hold your phylactery.  Each night, the holder may transfer it to another evil player. You die if its current holder dies. Each night, choose a player to kill.",
     "image": "https://philipber99.github.io/botc/icons/lich.png",
     "reminders": [
-      "Phylactery holder",
-      "Transfer offered"
+      "Phylactery holder"
     ],
     "firstNight": 120,
     "otherNight": 120,
-    "firstNightReminder": "Wake Lich to choose any evil phylactery holder, including themself. Mark the holder. Wake the holder to offer a night transfer to another evil player (optional), moving the marker if accepted. Wake Lich for an optional kill. If the current holder dies, the Lich dies too. Apply Warlock next-kill block when a Demon kill would occur.",
-    "otherNightReminder": "Wake the current phylactery holder, even if this is the Lich; offer an optional transfer to another evil player, moving the marker if accepted. Then wake the Lich for their optional kill. If the current holder dies, the Lich dies. Apply Warlock next-kill block to the next Demon-caused kill. Clear Transfer offered after this night."
+    "firstNightReminder": "Wake Lich to choose any evil phylactery holder, including themself. Mark the holder. Wake the holder and inform them that they have the phylactery.",
+    "otherNightReminder": "Wake the current phylactery holder; offer an optional transfer to another evil player, moving the marker if accepted. Wake the Lich for their kill. "
   },
   {
     "id": "vampire",
