@@ -179,7 +179,7 @@
     ],
     "firstNight": 15,
     "otherNight": 0,
-    "firstNightReminder": "Wake the Demon and identify the Warlock. Remebe to mark warlock if/when they nominate and executed an Outsider.",
+    "firstNightReminder": "Wake the Demon and identify the Warlock. Remember to mark warlock if/when they nominate and executed an Outsider.",
     "otherNightReminder": "If the Warlock has the Executed an outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an outsider."
   },
   {
