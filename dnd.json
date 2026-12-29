@@ -228,7 +228,7 @@
     "id": "hunter",
     "name": "Hunter",
     "team": "townsfolk",
-    "ability": "If you are executed, pick a player. You learn their character and alignment.",
+    "ability": "If you are executed, during the night pick a player. You learn their character and alignment.",
     "image": "https://philipber99.github.io/botc/icons/hunter.png",
     "firstNight": 160,
     "otherNight": 160,
