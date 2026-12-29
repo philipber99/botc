@@ -113,21 +113,16 @@
     "ability": "You can cast 1 Divine spell per game at the time allowed by that spell. If you start the game next to any minions, one of those minions will know that one of their neighbors is the Cleric.",
     "image": "https://philipber99.github.io/botc/icons/cleric.png",
     "reminders": [
-      "Silence",
-      "Restoration",
-      "Divination",
       "Spell used",
-      "Silence target",
       "Silenced (left)",
       "Silenced (target)",
       "Silenced (right)",
-      "Silence expires",
       "Restoration (immune)"
     ],
     "firstNight": 35,
     "otherNight": 35,
     "firstNightReminder": "Wake Cleric; they may choose one Divine spell to cast. Wake one of any minions sitting next to the cleric: let them know one of their neighbors is a cleric.",
-    "otherNightReminder": "Check if a player has Restoration (immune) marker and remove it. Only if Cleric has an unused NIGHT spell, wake and offer to cast. Silence: choose target and both neighbors; track spell silence through the upcoming day, with on-stand exception. Restoration: clear all status effects on target player; give the Restoration target status. Consume use even when poisoned. Divination: have the player indicate 3 different character roles. Tell the player how many of those character roles are in play."
+    "otherNightReminder": "Remove Restoration and Silenced (left/target/right) markers. If Cleric has an unused spell, wake and offer to cast. Silence: choose target; mark neighbored as silenced and wake to inform them. Restoration: clear all status effects on target player; give the Restoration target status. Divination: have the player indicate 3 different character roles. Tell the player how many of those character roles are in play."
   },
   {
     "id": "druid",
@@ -142,7 +137,6 @@
     ],
     "firstNight": 150,
     "otherNight": 150,
-    "firstNightReminder": "If unused and a dead player is available, wake the Druid; they may resurrect a dead player, who becomes feral. Mark Ability used, Resurrected and Feral (Druid). Clear feral on an execution or the affected player's death.",
     "otherNightReminder": "If unused and a dead player is available, wake the Druid; they may resurrect a dead player, who becomes feral. Mark Ability used, Resurrected and Feral (Druid). Clear feral on an execution or the affected player's death."
   },
   {
@@ -227,7 +221,7 @@
     ],
     "firstNight": 50,
     "otherNight": 50,
-    "firstNightReminder": "Wake Sorcerer; give one Arcane spell chosen by ST.",
+    "firstNightReminder": "Wake Sorcerer; give one Arcane spell.",
     "otherNightReminder": "Only if Sorcerer has an unused NIGHT spell (Advance Time, Detact Magic), wake and offer to cast. Advance Time: immediately end the night. Detect Magic: tell them what status effects are on their neighbors and themselves. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
   },
   {
@@ -291,8 +285,7 @@
     ],
     "firstNight": 175,
     "otherNight": 175,
-    "firstNightReminder": "Optional ST checkpoint: if unused, you may trigger Elemental now or at ANY daytime/nighttime moment. Select a player at random; resolve a possible death and protections. Mark Random death used only when triggered. This is once per game, not every night.",
-    "otherNightReminder": "Optional ST checkpoint: if unused, you may trigger Elemental now or at ANY daytime/nighttime moment. Select a player at random; resolve a possible death and protections. Mark Random death used only when triggered. This is once per game, not every night."
+    "otherNightReminder": "Reminder that you may kill a player anytime."
   },
   {
     "id": "sprite",
@@ -355,7 +348,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "firstNightReminder": "",
-    "otherNightReminder": "Remove Last Host (revenant) markers from all players. Clear the Possessed and Silenced (Revenant) marker from all players, adding Last Host instead. This happens even if the Revenant will not be woken up. Only if Revenant is dead and their power remains: wake them to choose a living host other than the previous day's host. Mark Possessed and that they are Silenced (Revenant); show Revenant the target's character token. They may use their ability if unspent. Execution of the current host loses the Revenant's power; a former host's execution does not. Recheck if Revenant dies later tonight. Any players with the Possessed effect can not use their powers."
+    "otherNightReminder": "Only if dead and does not have the Power Lost marker: Remove Last Host (revenant) markers from all players. Clear the Possessed and Silenced (Revenant) marker from all players, adding Last Host instead. Wake revenant to choose a living host other than the previous day's host. Mark Possessed and that they are Silenced (Revenant); show Revenant the target's character token. They may use their ability right now if unspent. Any players with the Possessed effect can not use their powers. If host is executed, mark revenant with Power Lost at that time."
   },
   {
     "id": "doppelganger",
