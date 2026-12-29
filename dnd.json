@@ -315,7 +315,7 @@
       "Eaten"
     ],
     "firstNight": 0,
-    "otherNight": 70,
+    "otherNight": 50,
     "otherNightReminder": "Remove Regurgitated from all players. Change Eaten from players with this status to Regurgitated; unkill those players. Wake Ettin. They may eat one living non-Demon player: that player becomes dead, but is not killed. Mark that player as \"Eaten\" and dead."
   },
   {
@@ -328,8 +328,8 @@
       "Succubus-last charmed",
       "Succubus-charmed"
     ],
-    "firstNight": 60,
-    "otherNight": 60,
+    "firstNight": 50,
+    "otherNight": 50,
     "firstNightReminder": "Wake Succubus to choose 2-4 players. Mark them as charmed. Put Succubus to sleep. Wake the charmed players together. Indicate that they have been charmed by the Succubus and must have a private conversation the next day. Clear the last-charmed marks.",
     "otherNightReminder": "Mark charmed players as last charmed instead of charmed. Wake Succubus to choose 2-4 players. Ensure they are not last charmed. Mark them as charmed. Put Succubus to sleep. Wake the chosen players together. Indicate that they have been charmed by the Succubus and must have a private conversation the next day. Clear the last charmed marks."
   },
@@ -345,8 +345,8 @@
       "Power lost",
       "Last Host (Revenant)"
     ],
-    "firstNight": 0,
-    "otherNight": 0,
+    "firstNight": 5,
+    "otherNight": 5,
     "firstNightReminder": "",
     "otherNightReminder": "Only if dead and does not have the Power Lost marker: Remove Last Host (revenant) markers from all players. Clear the Possessed and Silenced (Revenant) marker from all players, adding Last Host instead. Wake revenant to choose a living host other than the previous day's host. Mark Possessed and that they are Silenced (Revenant); show Revenant the target's character token. They may use their ability right now if unspent. Any players with the Possessed effect can not use their powers. If host is executed, mark revenant with Power Lost at that time."
   },
@@ -414,8 +414,8 @@
       "Dies next night"
     ],
     "firstNight": 0,
-    "otherNight": 100,
-    "otherNightReminder": "Clear the Dies Next Night marker on any players and mark them as killed. Wake Beholder and ask it's next target. Mark that target with Dies Next Night."
+    "otherNight": 20,
+    "otherNightReminder": "Clear the Dies Next Night marker on any players and mark them as killed. Wake Beholder to delayed kill. Mark that target with Dies Next Night; do not wake target for their power."
   },
   {
     "id": "dragon",
@@ -430,7 +430,7 @@
       "Target 3"
     ],
     "firstNight": 0,
-    "otherNight": 130,
+    "otherNight": 20,
     "otherNightReminder": "Wake Dragon. If the last ACTUAL choice was nobody, choose three victims; otherwise choose one or nobody. Resolve each Demon-caused kill individually: an unused Warlock block prevents the next one, even in a multi-kill sequence. Apply defenses. Mark Skipped last night only if Dragon selected nobody, not if a chosen victim survived."
   },
   {
@@ -442,8 +442,8 @@
     "reminders": [
       "Phylactery holder"
     ],
-    "firstNight": 120,
-    "otherNight": 120,
+    "firstNight": 20,
+    "otherNight": 20,
     "firstNightReminder": "Wake Lich to choose any evil phylactery holder, including themself. Mark the holder. Wake the holder and inform them that they have the phylactery.",
     "otherNightReminder": "Wake the current phylactery holder; offer an optional transfer to another evil player, moving the marker if accepted. Wake the Lich for their kill. "
   },
@@ -459,8 +459,8 @@
       "Feral",
       "Turned evil (Vampire)"
     ],
-    "firstNight": 110,
-    "otherNight": 110,
+    "firstNight": 20,
+    "otherNight": 20,
     "firstNightReminder": "Wake Vampire to bite a player; Bite resolves next night separately.",
     "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. First bite of the game always converts to evil. If the latter, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
   },
