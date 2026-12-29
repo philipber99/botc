@@ -569,14 +569,14 @@
     "team": "traveller",
     "image": "https://philipber99.github.io/botc/icons/royal_diplomat.png",    
     "ability": "Twice per game, you may give a short speech before voting commences to execute a player.",
-    "reminders": ["first_use", "second_use"]
+    "reminders": ["spoke_once", "spoke_twice"]
   },
   {
     "id": "traveling_merchant",
     "name": "Traveling Merchant",
     "team": "traveller",
     "image": "https://philipber99.github.io/botc/icons/traveling_merchant.png",    
-    "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a one-time use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
+    "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a single use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
     "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
     "otherNight" : 30,
     "otherNightReminder" : "If the merchant does not have the trinket_sold marker, check if a player has the nominated_today flag (they nominated and the player was executed). If so, wake that player and ask if they want to buy a trinket. If they do, mark Merchant as trinket_sold. Mark player with good_trinket or evil_trinket dependong if player and merchant alignments match."
