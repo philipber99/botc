@@ -171,7 +171,7 @@
     "id": "warlock",
     "name": "Warlock",
     "team": "townsfolk",
-    "ability": "The demon knows who you are. If you nominate and execute an outsider, the demon does not get to choose a player to kill that night.",
+    "ability": "The demon knows who you are. If you nominate and execute an outsider, the demon does not kill that night.",
     "image": "https://philipber99.github.io/botc/icons/warlock.png",
     "reminders": [
       "Known to Demon",
@@ -179,7 +179,7 @@
     ],
     "firstNight": 15,
     "otherNight": 0,
-    "firstNightReminder": "Wake the Demon and identify the Warlock.",
+    "firstNightReminder": "Wake the Demon and identify the Warlock. Remebe to mark warlock if/when they nominate and executed an Outsider.",
     "otherNightReminder": "If the Warlock has the Executed an outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an outsider."
   },
   {
