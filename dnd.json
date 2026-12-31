@@ -190,19 +190,18 @@
       "Spell Cast",
       "Fooled by Wizard",
       "Minion not revealed to demon",
-      "Dispelled by Wizard",
       "All statuses removed"
     ],
     "firstNight": 20,
     "otherNight": 30,
-    "firstNightReminder": "Wake Wizard; choose one Arcane spell. They may only cast Seeming. If Seeming is cast, mark demon with seeming and make sure they are substituted with a minion when pointing out minions to the demon.",
-    "otherNightReminder": "Only if Wizard has an unused NIGHT spell (Advance Time, Dispel Magic), wake and offer to cast. Advance Time: immediately end the night. Dispel Magic: remove ALL three statuses from one player, not pending kills/bites. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
+    "firstNightReminder": "Wake Wizard; choose one Arcane spell. They may only cast Seeming immediately. If Seeming is cast, mark demon with seeming and make sure they are substituted with a minion when pointing out minions to the demon.",
+    "otherNightReminder": "If the wizard does not have the Spell Cast marker, wake and offer to cast a spell. If they cast, put Spell Cast marker on wizard."
   },
   {
     "id": "sorcerer",
     "name": "Sorcerer",
     "team": "townsfolk",
-    "ability": "You start with 1 Arcane spell given by the Storyteller. Once per game, you may cast it, even when dead.",
+    "ability": "You start with 1 Arcane spell given by the Storyteller. Once per game you may cast it, even when dead.",
     "image": "https://philipber99.github.io/botc/icons/sorcerer.png",
     "reminders": [
       "Advance Time",
@@ -212,12 +211,11 @@
       "Fooled by Sorcerer",
       "Dispelled by Sorcerer",
       "Minion not revealed to demon",
-      "All statuses removed"
     ],
     "firstNight": 30,
     "otherNight": 40,
     "firstNightReminder": "Wake Sorcerer; give one Arcane spell.",
-    "otherNightReminder": "Only if Sorcerer has an unused NIGHT spell (Advance Time, Detact Magic), wake and offer to cast. Advance Time: immediately end the night. Detect Magic: tell them what status effects are on their neighbors and themselves. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
+    "otherNightReminder": "If does not have Spell cast marker, wake and offer to cast spell. If cast, put Spell Cast marker."
   },
   {
     "id": "hunter",
