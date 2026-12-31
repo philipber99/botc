@@ -542,7 +542,7 @@
     "id": "cond_feral",
     "name": "Condition: Feral",
     "team": "fabled",
-    "ability": "You must vote to execute on every vote until someone is executed or the day ends. You may die if you do not vote appropriately when Feral. Dead players can not be feral.",
+    "ability": "You must vote to execute on every vote until someone is executed or the day ends. You may die if you do not vote appropriately when feral. Dead players can not be feral.",
     "image": "https://philipber99.github.io/botc/icons/feral.png",
     "firstNight": 0,
     "otherNight": 0,
