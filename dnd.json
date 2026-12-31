@@ -80,7 +80,7 @@
     ],
     "firstNight": 0,
     "otherNight": 220,
-    "otherNightReminder": "Check if good player was executed on the previous day. If so, wake the Barbarian and let them know they are feral."
+    "otherNightReminder": "Clear Feral on Barbarian. Check if good player was executed on the previous day. If so, wake the Barbarian and let them know they are feral; mark Barbarian as feral. Clear Good Was Executed marker."
   },
   {
     "id": "bard",
@@ -153,14 +153,13 @@
     "ability": "On the second night, choose a player to protect for the rest of the game. If they would die, you die instead and learn their alignment that night.",
     "image": "https://philipber99.github.io/botc/icons/paladin.png",
     "reminders": [
-      "paladin-protected",
-      "Alignment due",
-      "Paladin sacrificed"
+      "Protected by Paladin",
+      "Sacrificed"
     ],
     "firstNight": 0,
     "otherNight": 90,
     "firstNightReminder": "",
-    "otherNightReminder": "On NIGHT 2, wake Paladin to choose a permanent protected player. If a death would actually occur and Paladin is not poisoned, Paladin dies instead: mark Alignment due and reveal the protected player's alignment that night, even to a dead Paladin (false if poisoned when information is given). If Paladin is poisoned, no substitution; if no death needed preventing, no information. Recheck after later night kills."
+    "otherNightReminder": "If Paladin has Sacrified, wake and give alignment of Protected By Paladin then clear Sacrificed. On NIGHT 2, wake Paladin to choose a protected player; mark player as Protected By Paladin. If Protected By Paladin Player dies, mark Paladin as Sacrified."
   },
   {
     "id": "warlock",
