@@ -322,7 +322,7 @@
     "id": "succubus",
     "name": "Succubus",
     "team": "minion",
-    "ability": "Each night you may choose 2-4 players not chosen the previous night. During the discussion phase, they must leave the group and have a private discussion until nominations start. Anyone who does not may die. -1 outsiders.",
+    "ability": "Each night you may choose 2-4 players not chosen the previous night. During the discussion phase, they must leave the group and have a private discussion until nominations start. Anyone who does not may die. [-1 outsiders].",
     "image": "https://philipber99.github.io/botc/icons/succubus.png",
     "reminders": [
       "Succubus-last charmed",
@@ -408,7 +408,7 @@
     "id": "beholder",
     "name": "Beholder",
     "team": "demon",
-    "ability": "Your minions are eye stalks. Each night select a player. They can not wake this evening to use a power and will die on the following night. +1 outsider.",
+    "ability": "Your minions are eye stalks. Each night you may select a player. They can not wake this evening to use a power and will die on the following night. [+1 outsider]",
     "image": "https://philipber99.github.io/botc/icons/beholder.png",
     "reminders": [
       "Dies next night"
@@ -542,7 +542,7 @@
     "id": "cond_feral",
     "name": "Condition: Feral",
     "team": "fabled",
-    "ability": "You must vote to execute on every vote until someone is executed. This can span across days (unless you are the Barbarian). You may die if you do not vote appropriately when Feral. Dead players lose this status effect.",
+    "ability": "You must vote to execute on every vote until someone is executed or the day ends. You may die if you do not vote appropriately when Feral. Dead players can not be feral.",
     "image": "https://philipber99.github.io/botc/icons/feral.png",
     "firstNight": 0,
     "otherNight": 0,
