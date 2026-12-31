@@ -5,61 +5,51 @@
     "author": "LA Road Warrior",
     "firstNight": [
       "dusk",
-      "minioninfo",
-      "demoninfo",
-      "warlock",
-      "revenant",
-      "cleric",
       "dndwizard",
       "sorcerer",
-      "succubus",
+      "minioninfo",
+      "demoninfo",
       "beholder",
-      "vampire",
-      "bard",
       "lich",
-      "rogue",
-      "druid",
-      "hunter",
+      "vampire",
+      "warlock",
+      "cleric",
+      "succubus",
+      "bard",
       "elemental",
-      "sprite",
-      "eyestalk_poison",
-      "eyestalk_silence",
-      "eyestalk_feral",
       "hired_mercenary",
-      "traveling_merchant",
       "the_pilgrim",
       "dawn"
     ],
     "otherNight": [
       "dusk",
-      "revenant",
-      "doppelganger",
-      "cleric",
+      "sprite",
       "dndwizard",
       "sorcerer",
-      "succubus",
-      "ettin",
-      "paladin",
-      "barbarian",
-      "fighter",
+      "doppelganger",
+      "hired_mercenary",
       "warlock",
       "dndmonk",
+      "paladin",
       "beholder",
-      "vampire",
-      "lich",
-      "dragon",
-      "rogue",
-      "druid",
-      "hunter",
-      "bard",
-      "elemental",
-      "sprite",
       "eyestalk_poison",
       "eyestalk_silence",
       "eyestalk_feral",
-      "hired_mercenary",
+      "vampire",
+      "lich",
+      "dragon",
+      "revenant",
+      "ettin",
+      "cleric",
+      "the_pilgrim",
+      "succubus",
+      "barbarian",
+      "fighter",
+      "rogue",
+      "druid",
+      "hunter",
+      "elemental",
       "traveling_merchant",
-      "the_pilgrim",      
       "dawn"
     ],
     "almanac": "https://1drv.ms/x/c/9338706e82e77998/IQC2UnQn9cQfSKVr8ewL5p2BAbFyUUazimbWCmZHOiE47OE?e=zIL1aO"
@@ -71,11 +61,11 @@
     "ability": "Once per round, you can challenge a player to ro-sham-bo. That night, if the loser is good they might die otherwise if they are evil they will not get to use their power.",
     "image": "https://philipber99.github.io/botc/icons/fighter.png",
     "reminders": [
-        "fight lost",
-        "no wake (fight lost)"
+      "fight lost",
+      "no wake (fight lost)"
     ],
-    "firstNight": 40,
-    "otherNight": 40,
+    "firstNight": 0,
+    "otherNight": 230,
     "otherNightReminder": "Check if a player has the fight lost marker. If they do, you may kill them if they are good or they are not woken up on this night if they are evil."
   },
   {
@@ -88,8 +78,8 @@
       "Feral (Barbarian; day)",
       "Good was executed"
     ],
-    "firstNight": 40,
-    "otherNight": 40,
+    "firstNight": 0,
+    "otherNight": 220,
     "otherNightReminder": "Check if good player was executed on the previous day. If so, wake the Barbarian and let them know they are feral."
   },
   {
@@ -104,8 +94,8 @@
       "Shown Revenant",
       "Shown Doppelganger"
     ],
-    "firstNight": 115,
-    "otherNight": 165,
+    "firstNight": 120,
+    "otherNight": 0,
     "firstNightReminder": "Wake Bard; show 2 minion tokens, one of which is in play."
   },
   {
@@ -121,8 +111,8 @@
       "Silenced (right)",
       "Restoration (immune)"
     ],
-    "firstNight": 35,
-    "otherNight": 35,
+    "firstNight": 100,
+    "otherNight": 190,
     "firstNightReminder": "Wake Cleric; they may choose one Divine spell to cast. Wake one of any minions sitting next to the cleric: let them know one of their neighbors is a cleric.",
     "otherNightReminder": "Remove Restoration and Silenced (left/target/right) markers. If Cleric has an unused spell, wake and offer to cast. Silence: choose target; mark neighbored as silenced and wake to inform them. Restoration: clear all status effects on target player; give the Restoration target status. Divination: have the player indicate 3 different character roles. Tell the player how many of those character roles are in play."
   },
@@ -137,8 +127,8 @@
       "Resurrected",
       "Feral (Druid)"
     ],
-    "firstNight": 150,
-    "otherNight": 150,
+    "firstNight": 0,
+    "otherNight": 250,
     "firstNightReminder": "",
     "otherNightReminder": "If unused and a dead player is available, wake the Druid; they may resurrect a dead player, who becomes feral. Mark Ability used, Resurrected and Feral (Druid). Clear feral on an execution or the affected player's death."
   },
@@ -152,7 +142,7 @@
       "monk-protected"
     ],
     "firstNight": 0,
-    "otherNight": 50,
+    "otherNight": 80,
     "firstNightReminder": "",
     "otherNightReminder": "Wake the Monk. They choose a player other than themselves, who is safe from the Demon tonight. Replace the old protection marker and clear it at dawn."
   },
@@ -168,7 +158,7 @@
       "Paladin sacrificed"
     ],
     "firstNight": 0,
-    "otherNight": 80,
+    "otherNight": 90,
     "firstNightReminder": "",
     "otherNightReminder": "On NIGHT 2, wake Paladin to choose a permanent protected player. If a death would actually occur and Paladin is not poisoned, Paladin dies instead: mark Alignment due and reveal the protected player's alignment that night, even to a dead Paladin (false if poisoned when information is given). If Paladin is poisoned, no substitution; if no death needed preventing, no information. Recheck after later night kills."
   },
@@ -182,8 +172,8 @@
       "Known to Demon",
       "Executed an outsider"
     ],
-    "firstNight": 15,
-    "otherNight": 0,
+    "firstNight": 90,
+    "otherNight": 70,
     "firstNightReminder": "Wake the Demon and identify the Warlock. Remember to mark warlock if/when they nominate and executed an Outsider.",
     "otherNightReminder": "If the Warlock has the Executed an outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an outsider."
   },
@@ -203,8 +193,8 @@
       "Dispelled by Wizard",
       "All statuses removed"
     ],
-    "firstNight": 1,
-    "otherNight": 1,
+    "firstNight": 20,
+    "otherNight": 30,
     "firstNightReminder": "Wake Wizard; choose one Arcane spell. They may only cast Seeming. If Seeming is cast, mark demon with seeming and make sure they are substituted with a minion when pointing out minions to the demon.",
     "otherNightReminder": "Only if Wizard has an unused NIGHT spell (Advance Time, Dispel Magic), wake and offer to cast. Advance Time: immediately end the night. Dispel Magic: remove ALL three statuses from one player, not pending kills/bites. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
   },
@@ -224,8 +214,8 @@
       "Minion not revealed to demon",
       "All statuses removed"
     ],
-    "firstNight": 1,
-    "otherNight": 1,
+    "firstNight": 30,
+    "otherNight": 40,
     "firstNightReminder": "Wake Sorcerer; give one Arcane spell.",
     "otherNightReminder": "Only if Sorcerer has an unused NIGHT spell (Advance Time, Detact Magic), wake and offer to cast. Advance Time: immediately end the night. Detect Magic: tell them what status effects are on their neighbors and themselves. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
   },
@@ -235,8 +225,8 @@
     "team": "townsfolk",
     "ability": "If you are executed, during the night pick a player. You learn their character and alignment.",
     "image": "https://philipber99.github.io/botc/icons/hunter.png",
-    "firstNight": 160,
-    "otherNight": 160,
+    "firstNight": 0,
+    "otherNight": 260,
     "reminders": [
       "Executed"
     ],
@@ -247,14 +237,14 @@
     "id": "rogue",
     "name": "Rogue",
     "team": "townsfolk",
-    "ability": "One time at night except the first, you may kill someone. If they are a townsfolk, you die as well.",
+    "ability": "One time at night except the first, you may kill someone. If they are are a townsfolk, you die as well.",
     "image": "https://philipber99.github.io/botc/icons/rogue.png",
     "reminders": [
       "Ability used",
       "Rogue target"
     ],
-    "firstNight": 140,
-    "otherNight": 140,
+    "firstNight": 0,
+    "otherNight": 240,
     "firstNightReminder": "",
     "otherNightReminder": "If unused, wake Rogue; they may choose someone to kill. Mark Ability used and target if they do. If the target is a townsfolk, Rogue also dies. Apply protections/substitutions and check Lich phylactery or Paladin consequences."
   },
@@ -289,8 +279,8 @@
       "Random death used",
       "Random death victim"
     ],
-    "firstNight": 175,
-    "otherNight": 175,
+    "firstNight": 130,
+    "otherNight": 270,
     "firstNightReminder": "",
     "otherNightReminder": "Reminder that you may kill a player anytime."
   },
@@ -308,7 +298,7 @@
       "Swapped Roles (D)"
     ],
     "firstNight": 0,
-    "otherNight": 0,
+    "otherNight": 20,
     "firstNightReminder": "",
     "otherNightReminder": "If the Sprite has the Just Killed status, tell the Sprite how many people will swap roles. Choose the players to swap roles/alignments and if their powers refresh."
   },
@@ -323,7 +313,7 @@
       "Eaten"
     ],
     "firstNight": 0,
-    "otherNight": 50,
+    "otherNight": 180,
     "firstNightReminder": "",
     "otherNightReminder": "Remove Regurgitated from all players. Change Eaten from players with this status to Regurgitated; unkill those players. Wake Ettin. They may eat one living non-Demon player: that player becomes dead, but is not killed. Mark that player as \"Eaten\" and dead."
   },
@@ -337,8 +327,8 @@
       "Succubus-last charmed",
       "Succubus-charmed"
     ],
-    "firstNight": 50,
-    "otherNight": 50,
+    "firstNight": 110,
+    "otherNight": 210,
     "firstNightReminder": "Wake Succubus to choose 2-4 players. Mark them as charmed. Put Succubus to sleep. Wake the charmed players together. Indicate that they have been charmed by the Succubus and must have a private conversation the next day. Clear the last-charmed marks.",
     "otherNightReminder": "Mark charmed players as last charmed instead of charmed. Wake Succubus to choose 2-4 players. Ensure they are not last charmed. Mark them as charmed. Put Succubus to sleep. Wake the chosen players together. Indicate that they have been charmed by the Succubus and must have a private conversation the next day. Clear the last charmed marks."
   },
@@ -354,8 +344,8 @@
       "Power lost",
       "Last Host (Revenant)"
     ],
-    "firstNight": 5,
-    "otherNight": 5,
+    "firstNight": 0,
+    "otherNight": 170,
     "firstNightReminder": "",
     "otherNightReminder": "Only if dead and does not have the Power Lost marker: Remove Last Host (revenant) markers from all players. Clear the Possessed and Silenced (Revenant) marker from all players, adding Last Host instead. Wake revenant to choose a living host other than the previous day's host. Mark Possessed and that they are Silenced (Revenant); show Revenant the target's character token. They may use their ability right now if unspent. Any players with the Possessed effect can not use their powers. If host is executed, mark revenant with Power Lost at that time."
   },
@@ -371,7 +361,7 @@
       "Copied use spent"
     ],
     "firstNight": 0,
-    "otherNight": 30,
+    "otherNight": 50,
     "firstNightReminder": "",
     "otherNightReminder": "On NIGHT 2 only, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a FRESH copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
   },
@@ -385,7 +375,7 @@
       "Poisoned (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 30,
+    "otherNight": 110,
     "firstNightReminder": "",
     "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
   },
@@ -399,7 +389,7 @@
       "Silenced (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 30,
+    "otherNight": 120,
     "firstNightReminder": "",
     "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
@@ -413,7 +403,7 @@
       "Feral (eye stalk)"
     ],
     "firstNight": 0,
-    "otherNight": 30,
+    "otherNight": 130,
     "firstNightReminder": "",
     "otherNightReminder": "Clear all players with feral (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as feral (eye stalk). Wake feral player and inform them."
   },
@@ -426,8 +416,8 @@
     "reminders": [
       "Dies next night"
     ],
-    "firstNight": 0,
-    "otherNight": 20,
+    "firstNight": 60,
+    "otherNight": 100,
     "firstNightReminder": "Wake Beholder for delayed kill. Mark that target with Dies Next Night; do not wake target for their power.",
     "otherNightReminder": "Clear the Dies Next Night marker on any players and mark them as killed. Wake Beholder for delayed kill. Mark that target with Dies Next Night; do not wake target for their power."
   },
@@ -444,7 +434,7 @@
       "Target 3"
     ],
     "firstNight": 0,
-    "otherNight": 20,
+    "otherNight": 160,
     "firstNightReminder": "",
     "otherNightReminder": "Wake Dragon. If marked Skipped Last Night, clear that marker and choose three victims; otherwise choose one or nobody. If nobody, mark as Skipped Last Night."
   },
@@ -457,8 +447,8 @@
     "reminders": [
       "Phylactery holder"
     ],
-    "firstNight": 20,
-    "otherNight": 20,
+    "firstNight": 70,
+    "otherNight": 150,
     "firstNightReminder": "Wake Lich to choose any evil phylactery holder, including themself. Mark the holder. Wake the holder and inform them that they have the phylactery.",
     "otherNightReminder": "Wake the current phylactery holder; offer an optional transfer to another evil player, moving the marker if accepted. Wake the Lich for their kill. "
   },
@@ -474,8 +464,8 @@
       "Feral",
       "Turned evil (Vampire)"
     ],
-    "firstNight": 20,
-    "otherNight": 20,
+    "firstNight": 80,
+    "otherNight": 140,
     "firstNightReminder": "Wake Vampire to bite a player; Bite resolves next night separately.",
     "otherNightReminder": "Resolve last night's bite: Storyteller chooses death OR evil+poisoned. First bite of the game always converts to evil. If evil-converted, wake the player and advise of alignment change. Clear old pending bite marker; wake Vampire to bite again and mark a new pending bite."
   },
@@ -498,7 +488,7 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": []
-  },  
+  },
   {
     "id": "dndspelldivination",
     "name": "Divine: Divination",
@@ -549,7 +539,7 @@
     "otherNight": 0,
     "reminders": [],
     "remindersGlobal": [
-        "Silenced"
+      "Silenced"
     ]
   },
   {
@@ -562,7 +552,7 @@
     "otherNight": 0,
     "reminders": [],
     "remindersGlobal": [
-        "Feral"   
+      "Feral"
     ]
   },
   {
@@ -575,52 +565,64 @@
     "otherNight": 0,
     "reminders": [],
     "remindersGlobal": [
-        "Poisoned"      
-    ]    
+      "Poisoned"
+    ]
   },
   {
     "id": "royal_diplomat",
     "name": "Royal Diplomat",
     "team": "traveller",
-    "image": "https://philipber99.github.io/botc/icons/royal_diplomat.png",    
+    "image": "https://philipber99.github.io/botc/icons/royal_diplomat.png",
     "ability": "Twice per game, you may give a short speech before voting commences to execute a player.",
-    "reminders": ["spoke_once", "spoke_twice"]
+    "reminders": [
+      "spoke_once",
+      "spoke_twice"
+    ]
   },
   {
     "id": "traveling_merchant",
     "name": "Traveling Merchant",
     "team": "traveller",
-    "image": "https://philipber99.github.io/botc/icons/traveling_merchant.png",    
+    "image": "https://philipber99.github.io/botc/icons/traveling_merchant.png",
     "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a single use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
-    "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
-    "otherNight" : 30,
+    "reminders": [
+      "nominated_today",
+      "good_trinket",
+      "evil_trinket",
+      "trinket_sold"
+    ],
+    "otherNight": 280,
     "firstNightReminder": "",
-    "otherNightReminder" : "If the merchant does not have the trinket_sold marker, check if a player has the nominated_today flag (they nominated and the player was executed). If so, wake that player and ask if they want to buy a trinket. If they do, mark Merchant as trinket_sold. Mark player with good_trinket or evil_trinket dependong if player and merchant alignments match."
-  }, 
+    "otherNightReminder": "If the merchant does not have the trinket_sold marker, check if a player has the nominated_today flag (they nominated and the player was executed). If so, wake that player and ask if they want to buy a trinket. If they do, mark Merchant as trinket_sold. Mark player with good_trinket or evil_trinket dependong if player and merchant alignments match."
+  },
   {
     "id": "hired_mercenary",
     "name": "Hired Mercenary",
     "team": "traveller",
-    "image": "https://philipber99.github.io/botc/icons/hired_mercenary.png",    
+    "image": "https://philipber99.github.io/botc/icons/hired_mercenary.png",
     "ability": "A random player has hired a mercenary. Once per game, the hiring player may kidnap another player for 1 day. That player registers as dead until the following night.",
-    "reminders": ["hired_mercenary", "mercenary_used", "kidnapped"],
-    "firstNight" : 30,
-    "otherNight" : 30,
-    "firstNightReminder" : "Mark a random player from the same team with hired_mercenary. Wake that player and tell them they have a hired mercenary. They can use them the first night.",
-    "otherNightReminder" : "Check if a player is marked as kidnapped. If so, remove the tag. At dawn, tell players the player is now alive. Otherwise, if a player is marked as hired_mercenary and has not been marked with mercenary used, wake them up. Ask if they want to kidnap anyone. If they do, mark the player with mercenary_used and mark the target player with kidnapped."
-  }, 
+    "reminders": [
+      "hired_mercenary",
+      "mercenary_used",
+      "kidnapped"
+    ],
+    "firstNight": 140,
+    "otherNight": 60,
+    "firstNightReminder": "Mark a random player from the same team with hired_mercenary. Wake that player and tell them they have a hired mercenary. They can use them the first night.",
+    "otherNightReminder": "Check if a player is marked as kidnapped. If so, remove the tag. At dawn, tell players the player is now alive. Otherwise, if a player is marked as hired_mercenary and has not been marked with mercenary used, wake them up. Ask if they want to kidnap anyone. If they do, mark the player with mercenary_used and mark the target player with kidnapped."
+  },
   {
     "id": "the_pilgrim",
     "name": "The Pilgrim",
     "team": "traveller",
-    "image": "https://philipber99.github.io/botc/icons/the_pilgrim.png",    
+    "image": "https://philipber99.github.io/botc/icons/the_pilgrim.png",
     "ability": "You start with 1 cleric spell.",
-    "reminders": ["spell_consumed"],
-    "firstNight" : 30,
-    "otherNight" : 30,
-    "firstNightReminder" : "Wake the player and tell them what spell they have. Mark the spell tag from the cleric list on the player.",
-    "otherNightReminder" : "Check if the player has not used their spell. If they have not, wake them and ask if they want to use it. If so, mark the player with spell_consumed and execute the spell as per that spell's rules."
+    "reminders": [
+      "spell_consumed"
+    ],
+    "firstNight": 150,
+    "otherNight": 200,
+    "firstNightReminder": "Wake the player and tell them what spell they have. Mark the spell tag from the cleric list on the player.",
+    "otherNightReminder": "Check if the player has not used their spell. If they have not, wake them and ask if they want to use it. If so, mark the player with spell_consumed and execute the spell as per that spell's rules."
   }
 ]
-
-
