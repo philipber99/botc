@@ -137,6 +137,7 @@
     ],
     "firstNight": 150,
     "otherNight": 150,
+    "firstNightReminder": "",
     "otherNightReminder": "If unused and a dead player is available, wake the Druid; they may resurrect a dead player, who becomes feral. Mark Ability used, Resurrected and Feral (Druid). Clear feral on an execution or the affected player's death."
   },
   {
@@ -150,6 +151,7 @@
     ],
     "firstNight": 0,
     "otherNight": 90,
+    "firstNightReminder": "",
     "otherNightReminder": "Wake the Monk. They choose a player other than themselves, who is safe from the Demon tonight. Replace the old protection marker and clear it at dawn."
   },
   {
@@ -165,6 +167,7 @@
     ],
     "firstNight": 0,
     "otherNight": 80,
+    "firstNightReminder": "",
     "otherNightReminder": "On NIGHT 2, wake Paladin to choose a permanent protected player. If a death would actually occur and Paladin is not poisoned, Paladin dies instead: mark Alignment due and reveal the protected player's alignment that night, even to a dead Paladin (false if poisoned when information is given). If Paladin is poisoned, no substitution; if no death needed preventing, no information. Recheck after later night kills."
   },
   {
@@ -235,6 +238,7 @@
     "reminders": [
       "Executed"
     ],
+    "firstNightReminder": "",
     "otherNightReminder": "If the Hunter has the Executed reminder, wake the hunter and have them pick a player. Tell them the player's character and alignment. Remove the Executed reminder."
   },
   {
@@ -285,6 +289,7 @@
     ],
     "firstNight": 175,
     "otherNight": 175,
+    "firstNightReminder": "",
     "otherNightReminder": "Reminder that you may kill a player anytime."
   },
   {
@@ -302,6 +307,7 @@
     ],
     "firstNight": 180,
     "otherNight": 180,
+    "firstNightReminder": "",
     "otherNightReminder": "If the Sprite has the Just Killed status, tell the Sprite how many people will swap roles. Choose the players to swap roles/alignments and if their powers refresh."
   },
   {
@@ -316,6 +322,7 @@
     ],
     "firstNight": 0,
     "otherNight": 50,
+    "firstNightReminder": "",
     "otherNightReminder": "Remove Regurgitated from all players. Change Eaten from players with this status to Regurgitated; unkill those players. Wake Ettin. They may eat one living non-Demon player: that player becomes dead, but is not killed. Mark that player as \"Eaten\" and dead."
   },
   {
@@ -363,6 +370,7 @@
     ],
     "firstNight": 0,
     "otherNight": 30,
+    "firstNightReminder": "",
     "otherNightReminder": "On NIGHT 2 only, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a FRESH copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
   },
   {
@@ -376,6 +384,7 @@
     ],
     "firstNight": 0,
     "otherNight": 30,
+    "firstNightReminder": "",
     "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
   },
   {
@@ -389,6 +398,7 @@
     ],
     "firstNight": 0,
     "otherNight": 30,
+    "firstNightReminder": "",
     "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
   {
@@ -402,6 +412,7 @@
     ],
     "firstNight": 0,
     "otherNight": 30,
+    "firstNightReminder": "",
     "otherNightReminder": "Clear all players with feral (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as feral (eye stalk). Wake feral player and inform them."
   },
   {
@@ -432,6 +443,7 @@
     ],
     "firstNight": 0,
     "otherNight": 20,
+    "firstNightReminder": "",
     "otherNightReminder": "Wake Dragon. If marked Skipped Last Night, clear that marker and choose three victims; otherwise choose one or nobody. If nobody, mark as Skipped Last Night."
   },
   {
@@ -580,6 +592,7 @@
     "ability": "Once per game when a player is successfully executed, the nominating player can visit the merchant at night to buy a single use trinket. When used, if their alignments match the trinket will add 3 votes at a trial. If their alignments differ the trinket subtracts 3 votes.",
     "reminders": ["nominated_today", "good_trinket", "evil_trinket", "trinket_sold"],
     "otherNight" : 30,
+    "firstNightReminder": "",
     "otherNightReminder" : "If the merchant does not have the trinket_sold marker, check if a player has the nominated_today flag (they nominated and the player was executed). If so, wake that player and ask if they want to buy a trinket. If they do, mark Merchant as trinket_sold. Mark player with good_trinket or evil_trinket dependong if player and merchant alignments match."
   }, 
   {
