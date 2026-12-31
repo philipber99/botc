@@ -66,7 +66,7 @@
     ],
     "firstNight": 0,
     "otherNight": 230,
-    "otherNightReminder": "Check if a player has the fight lost marker. If they do, you may kill them if they are good or they are not woken up on this night if they are evil."
+    "otherNightReminder": "Check if a player has the Fight Lost marker. If they do, you may kill them if they are good or they are not woken up on this night if they are evil. Remove the Fight Lost marker."
   },
   {
     "id": "barbarian",
@@ -123,14 +123,14 @@
     "ability": "Once per game at night, you can resurrect a dead player. They are feral for the remainder of the game (unless dispelled).",
     "image": "https://philipber99.github.io/botc/icons/druid.png",
     "reminders": [
-      "Ability used",
+      "Ability Used",
       "Resurrected",
       "Feral (Druid)"
     ],
     "firstNight": 0,
     "otherNight": 250,
     "firstNightReminder": "",
-    "otherNightReminder": "If unused and a dead player is available, wake the Druid; they may resurrect a dead player, who becomes feral. Mark Ability used, Resurrected and Feral (Druid). Clear feral on an execution or the affected player's death."
+    "otherNightReminder": "If no Ability Used marker and at least 1 dead player, wake Druid; ask to resurrect a dead player. If so, mark Ability Used on Druid, mark Resurrected and Feral (Druid) on the resurrected player. Wake resurrected player and inform they are permenantly feral."
   },
   {
     "id": "dndmonk",
