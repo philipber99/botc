@@ -13,6 +13,7 @@
       "dndwizard",
       "sorcerer",
       "succubus",
+      "beholder",
       "vampire",
       "bard",
       "lich",
@@ -25,7 +26,6 @@
       "eyestalk_silence",
       "eyestalk_feral",
       "hired_mercenary",
-      "royal_diplomat",
       "traveling_merchant",
       "the_pilgrim",
       "dawn"
@@ -40,6 +40,9 @@
       "succubus",
       "ettin",
       "paladin",
+      "barbarian",
+      "fighter",
+      "warlock",
       "dndmonk",
       "beholder",
       "vampire",
@@ -55,7 +58,6 @@
       "eyestalk_silence",
       "eyestalk_feral",
       "hired_mercenary",
-      "royal_diplomat",
       "traveling_merchant",
       "the_pilgrim",      
       "dawn"
@@ -72,8 +74,8 @@
         "fight lost",
         "no wake (fight lost)"
     ],
-    "firstNight": 0,
-    "otherNight": 0,
+    "firstNight": 40,
+    "otherNight": 40,
     "otherNightReminder": "Check if a player has the fight lost marker. If they do, you may kill them if they are good or they are not woken up on this night if they are evil."
   },
   {
@@ -86,8 +88,8 @@
       "Feral (Barbarian; day)",
       "Good was executed"
     ],
-    "firstNight": 0,
-    "otherNight": 0,
+    "firstNight": 40,
+    "otherNight": 40,
     "otherNightReminder": "Check if good player was executed on the previous day. If so, wake the Barbarian and let them know they are feral."
   },
   {
@@ -150,7 +152,7 @@
       "monk-protected"
     ],
     "firstNight": 0,
-    "otherNight": 90,
+    "otherNight": 50,
     "firstNightReminder": "",
     "otherNightReminder": "Wake the Monk. They choose a player other than themselves, who is safe from the Demon tonight. Replace the old protection marker and clear it at dawn."
   },
@@ -201,8 +203,8 @@
       "Dispelled by Wizard",
       "All statuses removed"
     ],
-    "firstNight": 0,
-    "otherNight": 0,
+    "firstNight": 1,
+    "otherNight": 1,
     "firstNightReminder": "Wake Wizard; choose one Arcane spell. They may only cast Seeming. If Seeming is cast, mark demon with seeming and make sure they are substituted with a minion when pointing out minions to the demon.",
     "otherNightReminder": "Only if Wizard has an unused NIGHT spell (Advance Time, Dispel Magic), wake and offer to cast. Advance Time: immediately end the night. Dispel Magic: remove ALL three statuses from one player, not pending kills/bites. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
   },
@@ -222,8 +224,8 @@
       "Minion not revealed to demon",
       "All statuses removed"
     ],
-    "firstNight": 50,
-    "otherNight": 50,
+    "firstNight": 1,
+    "otherNight": 1,
     "firstNightReminder": "Wake Sorcerer; give one Arcane spell.",
     "otherNightReminder": "Only if Sorcerer has an unused NIGHT spell (Advance Time, Detact Magic), wake and offer to cast. Advance Time: immediately end the night. Detect Magic: tell them what status effects are on their neighbors and themselves. Consume use even if poisoned. Check if any characters were dispelled the previous night and remove those markers."
   },
@@ -305,8 +307,8 @@
       "Swapped Roles (C)",
       "Swapped Roles (D)"
     ],
-    "firstNight": 180,
-    "otherNight": 180,
+    "firstNight": 0,
+    "otherNight": 0,
     "firstNightReminder": "",
     "otherNightReminder": "If the Sprite has the Just Killed status, tell the Sprite how many people will swap roles. Choose the players to swap roles/alignments and if their powers refresh."
   },
@@ -374,7 +376,7 @@
     "otherNightReminder": "On NIGHT 2 only, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a FRESH copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
   },
   {
-    "id": "eye_stalk_poison",
+    "id": "eyestalk_poison",
     "name": "Eye Stalk (Poison)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night you may select a different player, they are poisoned until the end of the next day.",
@@ -388,7 +390,7 @@
     "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
   },
   {
-    "id": "eye_stalk_silence",
+    "id": "eyestalk_silence",
     "name": "Eye Stalk (Silence)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night you may select a different player, they are silenced until the end of the next day.",
@@ -402,7 +404,7 @@
     "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
   {
-    "id": "eye_stalk_feral",
+    "id": "eyestalk_feral",
     "name": "Eye Stalk (Feral)",
     "team": "minion",
     "ability": "Beholder must be in play. Each night you may select a different player, they are feral until the end of the next day.",
