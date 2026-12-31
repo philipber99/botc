@@ -159,7 +159,7 @@
     "firstNight": 0,
     "otherNight": 90,
     "firstNightReminder": "",
-    "otherNightReminder": "If Paladin has Sacrified, wake and give alignment of Protected By Paladin then clear Sacrificed. On NIGHT 2, wake Paladin to choose a protected player; mark player as Protected By Paladin. If Protected By Paladin Player dies, mark Paladin as Sacrified."
+    "otherNightReminder": "If Paladin has Sacrified, wake and give alignment of Protected By Paladin then clear Sacrificed. On NIGHT 2, wake Paladin to choose a protected player; mark player as Protected By Paladin. [Reminder: If Protected By Paladin Player dies, mark Paladin as Sacrified.]"
   },
   {
     "id": "warlock",
@@ -169,12 +169,12 @@
     "image": "https://philipber99.github.io/botc/icons/warlock.png",
     "reminders": [
       "Known to Demon",
-      "Executed an outsider"
+      "Executed an Outsider"
     ],
     "firstNight": 90,
     "otherNight": 70,
     "firstNightReminder": "Wake the Demon and identify the Warlock. Remember to mark warlock if/when they nominate and executed an Outsider.",
-    "otherNightReminder": "If the Warlock has the Executed an outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an outsider."
+    "otherNightReminder": "If the Warlock has the Executed an Outsider marker, the demon does not get to select a kill target (delayed kills still happen). Clear the Executed an Outsider marker."
   },
   {
     "id": "dndwizard",
@@ -285,7 +285,7 @@
     "id": "sprite",
     "name": "Sprite",
     "team": "outsider",
-    "ability": "If you are executed, on the next night any number of players will have their roles and alignments swapped. Spent abilities of swapped players may be refreshed. The Sprite will know how many people swapped.",
+    "ability": "If you are executed, on the next night any number of players will have their roles and alignments swapped. Spent abilities of swapped players may be refreshed. The Sprite will know how many people swapped. Clear the Just Killed marker.",
     "image": "https://philipber99.github.io/botc/icons/sprite.png",
     "reminders": [
       "Just Killed",
