@@ -102,7 +102,7 @@
     "id": "cleric",
     "name": "Cleric",
     "team": "townsfolk",
-    "ability": "You can cast 1 Divine spell per game at the time allowed by that spell. If you start the game next to any minions, one of those minions will know that one of their neighbors is the Cleric.",
+    "ability": "You can cast 1 Divine spell per game. If you start the game next to any minions, one of those minions will know that one of their neighbors is the Cleric.",
     "image": "https://philipber99.github.io/botc/icons/cleric.png",
     "reminders": [
       "Spell used",
@@ -136,7 +136,7 @@
     "id": "dndmonk",
     "name": "Monk",
     "team": "townsfolk",
-    "ability": "Each night*, choose a player (not yourself): they can not be targetted by a Demon ability tonight. This does not stop delayed effects from occurring.",
+    "ability": "Each night except the first, choose a player (not yourself): they can not be targetted by a Demon ability tonight. This does not stop delayed effects from occurring.",
     "image": "https://philipber99.github.io/botc/icons/monk.png",
     "reminders": [
       "monk-protected"
@@ -234,7 +234,7 @@
     "id": "rogue",
     "name": "Rogue",
     "team": "townsfolk",
-    "ability": "One time at night except the first, you may kill someone. If they are are a townsfolk, you die as well.",
+    "ability": "One time at night except the first, you may kill someone. If they are are a townsfolk, you are killed as well.",
     "image": "https://philipber99.github.io/botc/icons/rogue.png",
     "reminders": [
       "Ability used",
@@ -249,7 +249,7 @@
     "id": "dndgolem",
     "name": "Golem",
     "team": "outsider",
-    "ability": "You may only nominate once per game. When you do, if the nominee is not the Demon, they die.",
+    "ability": "You may only nominate once per game. When you do, if the nominee is not the Demon, you are killed.",
     "image": "https://philipber99.github.io/botc/icons/golem.png",
     "reminders": [
       "Nomination used"
@@ -270,7 +270,7 @@
     "id": "elemental",
     "name": "Elemental",
     "team": "outsider",
-    "ability": "Once per game a player may die.",
+    "ability": "Once per game a player may be killed at any time.",
     "image": "https://philipber99.github.io/botc/icons/elemental.png",
     "reminders": [
       "Random death used",
@@ -303,7 +303,7 @@
     "id": "ettin",
     "name": "Ettin",
     "team": "minion",
-    "ability": "Each night except the first, you may choose a living player (not the Demon) to eat: they are dead, but not killed. They will be regurgitated on the following night. You may not eat the same player 2 nights in a row.",
+    "ability": "Each night except the first, you may choose a living player (not the Demon) to eat: they register as dead, but are not killed. They will be regurgitated on the following night. You may not eat the same player 2 nights in a row.",
     "image": "https://philipber99.github.io/botc/icons/ettin.png",
     "reminders": [
       "Regurgitated",
@@ -312,7 +312,7 @@
     "firstNight": 0,
     "otherNight": 180,
     "firstNightReminder": "",
-    "otherNightReminder": "Remove Regurgitated from all players. Change Eaten from players with this status to Regurgitated; unkill those players. Wake Ettin. They may eat one living non-Demon player: that player becomes dead, but is not killed. Mark that player as \"Eaten\" and dead."
+    "otherNightReminder": "Remove Regurgitated from all players. Change Eaten from players with this status to Regurgitated; mark those players as alive. Wake Ettin. They may eat one living non-Demon player: that player becomes dead, but is not killed. Mark that player as \"Eaten\" and dead."
   },
   {
     "id": "succubus",
@@ -333,7 +333,7 @@
     "id": "revenant",
     "name": "Revenant",
     "team": "minion",
-    "ability": "Each night* while dead, you may possess a living good player. They are silenced and you gain their character ability until the end of the next day. If the possessed player is killed, you permanently lose this ability. You cannot possess the same player 2 days in a row.",
+    "ability": "Each night* while dead, you may possess a living good player. They are silenced and you gain their character ability until the end of the next day. If the possessed player is dies, you permanently lose this ability. You cannot possess the same player 2 days in a row.",
     "image": "https://philipber99.github.io/botc/icons/revenant.png",
     "reminders": [
       "Possessed (Revenant)",
@@ -360,7 +360,7 @@
     "firstNight": 0,
     "otherNight": 50,
     "firstNightReminder": "",
-    "otherNightReminder": "On NIGHT 2 only, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a FRESH copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
+    "otherNightReminder": "On the 2nd night, wake Doppelganger to choose a good player; mark copied player and character. They remain evil but register as the chosen character. They gain a fresh copy of that ability even if its owner's use was spent; track their own use. Start-only powers give no benefit. Check later night timing of any copied ability."
   },
   {
     "id": "eyestalk_poison",
@@ -408,7 +408,7 @@
     "id": "beholder",
     "name": "Beholder",
     "team": "demon",
-    "ability": "Your minions are eye stalks. Each night you may select a player. They can not wake this evening to use a power and will die on the following night. [+1 outsider]",
+    "ability": "Your minions are eye stalks. Each night you may select a player. They can not wake this evening to use a power and are killed on the following night. [+1 outsider]",
     "image": "https://philipber99.github.io/botc/icons/beholder.png",
     "reminders": [
       "Dies next night"
@@ -422,7 +422,7 @@
     "id": "dragon",
     "name": "Dragon",
     "team": "demon",
-    "ability": "Each night*, you may choose a player: they die. If your last choice was no-one, choose 3 players tonight.",
+    "ability": "Each night*, you may choose a player: they are killed. If your last choice was no-one, choose 3 players tonight.",
     "image": "https://philipber99.github.io/botc/icons/dragon.png",
     "reminders": [
       "Skipped last night",
@@ -453,7 +453,7 @@
     "id": "vampire",
     "name": "Vampire Lord",
     "team": "demon",
-    "ability": "Each night, choose a player to bite. On the following night, they will die or become evil and poisoned. [-1 minions]",
+    "ability": "Each night, choose a player to bite. On the following night, they are killed or become evil and poisoned. [-1 minions]",
     "image": "https://philipber99.github.io/botc/icons/vampire.png",
     "reminders": [
       "Bite resolves next night",
@@ -597,7 +597,7 @@
     "name": "Hired Mercenary",
     "team": "traveller",
     "image": "https://philipber99.github.io/botc/icons/hired_mercenary.png",
-    "ability": "A random player has hired a mercenary. Once per game, the hiring player may kidnap another player for 1 day. That player registers as dead until the following night.",
+    "ability": "A random player has hired a mercenary. Once per game at night, that player may kidnap someoen for 1 day. That player registers as dead until the following night. If exiled, the exiler must ro-sham-bo against you. If they lose, they die.",
     "reminders": [
       "hired_mercenary",
       "mercenary_used",
