@@ -597,7 +597,7 @@
     "name": "Hired Mercenary",
     "team": "traveller",
     "image": "https://philipber99.github.io/botc/icons/hired_mercenary.png",
-    "ability": "A random player has hired a mercenary. Once per game at night, that player may kidnap someoen for 1 day. That player registers as dead until the following night. If exiled, the exiler must ro-sham-bo against you. If they lose, they die.",
+    "ability": "A random player has hired a mercenary. Once per game at night, that player may kidnap someone for 1 day. That player registers as dead until the following night. If exiled, the exiler must ro-sham-bo against you. If they lose, they die.",
     "reminders": [
       "hired_mercenary",
       "mercenary_used",
