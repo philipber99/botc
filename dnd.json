@@ -374,7 +374,7 @@
     "firstNight": 0,
     "otherNight": 110,
     "firstNightReminder": "",
-    "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as poisoned (eye stalk)"
+    "otherNightReminder": "Clear all players with poisoned (eye stalk). Wake eye stalk. Ask them to choose a different player. Mark that player as poisoned (eye stalk)"
   },
   {
     "id": "eyestalk_silence",
@@ -388,7 +388,7 @@
     "firstNight": 0,
     "otherNight": 120,
     "firstNightReminder": "",
-    "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
+    "otherNightReminder": "Clear all players with silenced (eye stalk). Wake eye stalk. Ask them to choose a different player. Mark that player as silenced (eye stalk). Wake silenced player and inform them."
   },
   {
     "id": "eyestalk_feral",
@@ -402,7 +402,7 @@
     "firstNight": 0,
     "otherNight": 130,
     "firstNightReminder": "",
-    "otherNightReminder": "Clear all players with feral (eye stalk). Wake eye stalk. Ask them to choose a player. Mark that player as feral (eye stalk). Wake feral player and inform them."
+    "otherNightReminder": "Clear all players with feral (eye stalk). Wake eye stalk. Ask them to choose a different player. Mark that player as feral (eye stalk). Wake feral player and inform them."
   },
   {
     "id": "beholder",
