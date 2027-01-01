@@ -470,7 +470,7 @@
     "id": "dndspellsilence",
     "name": "Divine: Silence",
     "team": "fabled",
-    "ability": "During the night, pick a player. That player and both neighbouring players are silenced until the end of the day. Being on the stand temporarily dispels silence on the nominated player during their defense.",
+    "ability": "During the night, pick a player. That player and up to 2 neighbouring players are silenced until the end of the day. If there are 6 or less players, only 1 player can be silenced.",
     "image": "https://philipber99.github.io/botc/icons/silence.png",
     "firstNight": 0,
     "otherNight": 0,
